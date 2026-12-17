@@ -1,0 +1,21 @@
+{
+  "name": "@labex-labs/sitemap",
+  "version": "1.2.0",
+  "description": "Official XML sitemap and learning resources for LabEx, a hands-on platform for Linux, DevOps, cybersecurity, and programming.",
+  "main": "index.js",
+  "files": ["index.js", "README.md", "LICENSE"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/labex-labs/labex-sitemap.git"
+  },
+  "keywords": ["labex", "sitemap", "linux", "devops", "cybersecurity", "hands-on-learning"],
+  "author": "LabEx",
+  "license": "MIT",
+  "homepage": "https://labex.io/sitemap_index.xml",
+  "bugs": {
+    "url": "https://github.com/labex-labs/labex-sitemap/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
